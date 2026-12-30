@@ -1,0 +1,7 @@
+.env
+bet_log.csv
+bet_log.csv.tmp
+bet_list.csv
+__pycache__/
+.pytest_cache/
+*.pyc
